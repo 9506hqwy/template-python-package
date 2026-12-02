@@ -1,11 +1,11 @@
 {
     "recommendations": [
+        "astral-sh.ty",
         "charliermarsh.ruff",
         "davidanson.vscode-markdownlint",
         "editorconfig.editorconfig",
         "github.vscode-github-actions",
         "ms-python.python",
-        "ms-python.mypy-type-checker",
         "njpwerner.autodocstring",
         "tamasfe.even-better-toml",
         "task.vscode-task",

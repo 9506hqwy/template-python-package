@@ -49,7 +49,7 @@ uv run ruff check
 Check type annotation.
 
 ```sh
-uv run mypy ./src
+uv run ty check ./src
 ```
 
 ### Testing
